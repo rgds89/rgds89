@@ -1,6 +1,6 @@
 ### Olá sou Roger Silva ✌️
 
-- Atualmente trabalho na Matera como desenvolvedor backe-end
+- Atualmente trabalho na Matera como desenvolvedor backend
 - Utilzo este repositório para projetos particulares e treinamentos de tecnologia.
 
 <br /><h3>Tecnologia que utilizo no  dia a dia</h3>
